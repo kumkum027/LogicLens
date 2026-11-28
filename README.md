@@ -166,6 +166,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kumkum027/LogicLens/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/kumkum027/LogicLens/tree/main/0027-remove-element/) | Easy |
 | [0036-valid-sudoku](https://github.com/kumkum027/LogicLens/tree/main/0036-valid-sudoku/) | Medium |
+| [0042-trapping-rain-water](https://github.com/kumkum027/LogicLens/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/kumkum027/LogicLens/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/kumkum027/LogicLens/tree/main/0075-sort-colors/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kumkum027/LogicLens/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
@@ -269,6 +270,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0015-3sum](https://github.com/kumkum027/LogicLens/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kumkum027/LogicLens/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/kumkum027/LogicLens/tree/main/0027-remove-element/) | Easy |
+| [0042-trapping-rain-water](https://github.com/kumkum027/LogicLens/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/kumkum027/LogicLens/tree/main/0075-sort-colors/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kumkum027/LogicLens/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/kumkum027/LogicLens/tree/main/0088-merge-sorted-array/) | Easy |
@@ -430,6 +432,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/kumkum027/LogicLens/tree/main/0042-trapping-rain-water/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -496,9 +499,14 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/kumkum027/LogicLens/tree/main/0042-trapping-rain-water/) | Hard |
 | [1124-longest-well-performing-interval](https://github.com/kumkum027/LogicLens/tree/main/1124-longest-well-performing-interval/) | Medium |
 ## Timsort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0881-boats-to-save-people](https://github.com/kumkum027/LogicLens/tree/main/0881-boats-to-save-people/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/kumkum027/LogicLens/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
