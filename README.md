@@ -198,6 +198,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/kumkum027/LogicLens/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kumkum027/LogicLens/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kumkum027/LogicLens/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
+| [1813-sentence-similarity-iii](https://github.com/kumkum027/LogicLens/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/kumkum027/LogicLens/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/kumkum027/LogicLens/tree/main/1929-concatenation-of-array/) | Easy |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/kumkum027/LogicLens/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
@@ -294,6 +295,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/kumkum027/LogicLens/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/kumkum027/LogicLens/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/kumkum027/LogicLens/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1813-sentence-similarity-iii](https://github.com/kumkum027/LogicLens/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/kumkum027/LogicLens/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2109-adding-spaces-to-a-string](https://github.com/kumkum027/LogicLens/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kumkum027/LogicLens/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -319,6 +321,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kumkum027/LogicLens/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/kumkum027/LogicLens/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/kumkum027/LogicLens/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1813-sentence-similarity-iii](https://github.com/kumkum027/LogicLens/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/kumkum027/LogicLens/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2109-adding-spaces-to-a-string](https://github.com/kumkum027/LogicLens/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 ## Math
