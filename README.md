@@ -215,6 +215,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [2460-apply-operations-to-an-array](https://github.com/kumkum027/LogicLens/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/kumkum027/LogicLens/tree/main/2491-divide-players-into-teams-of-equal-skill/) | Medium |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/kumkum027/LogicLens/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
+| [3208-alternating-groups-ii](https://github.com/kumkum027/LogicLens/tree/main/3208-alternating-groups-ii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,6 +246,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kumkum027/LogicLens/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/kumkum027/LogicLens/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/kumkum027/LogicLens/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
+| [3208-alternating-groups-ii](https://github.com/kumkum027/LogicLens/tree/main/3208-alternating-groups-ii/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
