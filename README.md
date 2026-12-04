@@ -204,6 +204,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kumkum027/LogicLens/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kumkum027/LogicLens/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1813-sentence-similarity-iii](https://github.com/kumkum027/LogicLens/tree/main/1813-sentence-similarity-iii/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/kumkum027/LogicLens/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/kumkum027/LogicLens/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/kumkum027/LogicLens/tree/main/1929-concatenation-of-array/) | Easy |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/kumkum027/LogicLens/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
@@ -225,6 +226,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0680-valid-palindrome-ii](https://github.com/kumkum027/LogicLens/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0881-boats-to-save-people](https://github.com/kumkum027/LogicLens/tree/main/0881-boats-to-save-people/) | Medium |
 | [0948-bag-of-tokens](https://github.com/kumkum027/LogicLens/tree/main/0948-bag-of-tokens/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/kumkum027/LogicLens/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/kumkum027/LogicLens/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -246,6 +248,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/kumkum027/LogicLens/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1652-defuse-the-bomb](https://github.com/kumkum027/LogicLens/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kumkum027/LogicLens/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/kumkum027/LogicLens/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/kumkum027/LogicLens/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/kumkum027/LogicLens/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [3208-alternating-groups-ii](https://github.com/kumkum027/LogicLens/tree/main/3208-alternating-groups-ii/) | Medium |
@@ -372,6 +375,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0948-bag-of-tokens](https://github.com/kumkum027/LogicLens/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/kumkum027/LogicLens/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/kumkum027/LogicLens/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/kumkum027/LogicLens/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/kumkum027/LogicLens/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/kumkum027/LogicLens/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/kumkum027/LogicLens/tree/main/2491-divide-players-into-teams-of-equal-skill/) | Medium |
@@ -423,6 +427,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0350-intersection-of-two-arrays-ii](https://github.com/kumkum027/LogicLens/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/kumkum027/LogicLens/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kumkum027/LogicLens/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/kumkum027/LogicLens/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -519,6 +524,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [1124-longest-well-performing-interval](https://github.com/kumkum027/LogicLens/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/kumkum027/LogicLens/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kumkum027/LogicLens/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/kumkum027/LogicLens/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
