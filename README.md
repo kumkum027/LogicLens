@@ -428,6 +428,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kumkum027/LogicLens/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/kumkum027/LogicLens/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/kumkum027/LogicLens/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/kumkum027/LogicLens/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
@@ -450,6 +451,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0110-balanced-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -465,6 +467,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0110-balanced-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -548,4 +551,8 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/kumkum027/LogicLens/tree/main/0042-trapping-rain-water/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kumkum027/LogicLens/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
 <!---LeetCode Topics End-->
