@@ -453,6 +453,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0144-binary-tree-preorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Breadth-First Search
@@ -472,6 +473,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0144-binary-tree-preorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Stack
@@ -492,6 +494,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0110-balanced-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/kumkum027/LogicLens/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## DP on Trees
@@ -570,4 +573,12 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
