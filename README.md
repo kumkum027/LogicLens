@@ -461,12 +461,14 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0257-binary-tree-paths](https://github.com/kumkum027/LogicLens/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/kumkum027/LogicLens/tree/main/0100-same-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/kumkum027/LogicLens/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -483,6 +485,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0257-binary-tree-paths](https://github.com/kumkum027/LogicLens/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -505,6 +508,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0257-binary-tree-paths](https://github.com/kumkum027/LogicLens/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
