@@ -460,6 +460,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/kumkum027/LogicLens/tree/main/0257-binary-tree-paths/) | Easy |
+| [0450-delete-node-in-a-bst](https://github.com/kumkum027/LogicLens/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
@@ -485,6 +486,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0222-count-complete-tree-nodes](https://github.com/kumkum027/LogicLens/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/kumkum027/LogicLens/tree/main/0257-binary-tree-paths/) | Easy |
+| [0450-delete-node-in-a-bst](https://github.com/kumkum027/LogicLens/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
@@ -606,4 +608,8 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/kumkum027/LogicLens/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0450-delete-node-in-a-bst](https://github.com/kumkum027/LogicLens/tree/main/0450-delete-node-in-a-bst/) | Medium |
 <!---LeetCode Topics End-->
