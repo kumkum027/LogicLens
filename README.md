@@ -465,6 +465,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/kumkum027/LogicLens/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/kumkum027/LogicLens/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -492,6 +493,7 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | [0572-subtree-of-another-tree](https://github.com/kumkum027/LogicLens/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/kumkum027/LogicLens/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/kumkum027/LogicLens/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/kumkum027/LogicLens/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -615,4 +617,5 @@ It is an evolving learning space built around curiosity, consistency, and the ab
 | ------- | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/kumkum027/LogicLens/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/kumkum027/LogicLens/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/kumkum027/LogicLens/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 <!---LeetCode Topics End-->
